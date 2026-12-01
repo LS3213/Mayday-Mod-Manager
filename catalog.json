@@ -4,13 +4,15 @@
   "repository": "https://github.com/LS3213/Mayday-Mod-Manager",
   "manager": {
     "name": "Mayday 模组管理器",
-    "version": "1.2.6",
+    "version": "2.0.1",
     "author": "lansi",
-    "channel": "prerelease",
-    "tag": "manager-v1.2.6",
-    "download": "https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v1.2.6/Mayday-MOD-Manager-1.2.6.zip",
-    "sha256": "601a1e3618ab110a94de973883bd7fdb035f7a21ae5d7d55a8b64e8879b71c16",
-    "documentation": "docs/installation.md"
+    "channel": "release",
+    "tag": "manager-v2.0.1",
+    "download": "https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.0.1/Mayday-MOD-Manager-Full-2.0.1.zip",
+    "sha256": "fb1ca5050f30160cd9524f6d1dccbe1ed5ef4309bb9b546995261abb9969f3db",
+    "documentation": "docs/installation.md",
+    "game": "Mayday Airways",
+    "testedSteamBuild": 27058145
   },
   "mods": [
     {
@@ -22,7 +24,9 @@
       "tag": "mayday-save-v0.6.55",
       "download": "https://github.com/LS3213/Mayday-Mod-Manager/releases/download/mayday-save-v0.6.55/Mayday-Save-0.6.55.maydaymod",
       "sha256": "cf6a22e559c0e3b804390190b17c9cf6ea2e4d363d792844401cff239faba68b",
-      "documentation": "mods/mayday-save/README.md"
+      "documentation": "mods/mayday-save/README.md",
+      "game": "Mayday Airways Demo",
+      "status": "archived"
     }
   ]
 }

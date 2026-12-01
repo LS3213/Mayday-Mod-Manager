@@ -1,8 +1,10 @@
 # 存档管理 0.6.55
 
+> 历史发布，适用于原 Demo。Steam 正式版请使用游戏自带的存档功能。移植功能或转换旧数据可参阅 [正式版迁移指南](../../docs/demo-to-mono.md)。
+
 **把没飞完的航班留到下次继续。** 作者：lansi · QQ 交流群：974731412。
 
-[下载存档模组](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/mayday-save-v0.6.55/Mayday-Save-0.6.55.maydaymod) · [版本说明](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/mayday-save-v0.6.55) · [先安装模组管理器](../../docs/installation.md)
+[历史存档模组下载](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/mayday-save-v0.6.55/Mayday-Save-0.6.55.maydaymod) · [版本说明](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/mayday-save-v0.6.55) · [Demo 管理器历史安装文档](https://github.com/LS3213/Mayday-Mod-Manager/blob/fc64c4279e5768c8183915adba3225d791d73b64/docs/installation.md)
 
 适用于 Windows x64 版 Mayday Airways Demo；基于 Demo 0.14.11 开发确认。推荐管理器 **1.2.6**。包 ID 为 `mayday-save`，独立于管理器。房主安装 **0.6.55** 即可保存；要记录个人进度的好友使用同版并完成同步，其他好友无需安装。
 
@@ -74,7 +76,7 @@ P6～P10 计划范围已接入并完成定向验证，**不等于证明游戏每
 
 更新前先手动保存、退出并复制实际使用的整个 `saves` 目录。通过管理器删除旧包 → 重启清理 → 添加新版 → 启用 → 再重启。管理器保持 1.2.6，无需重新安装。只有要记录个人进度的好友需要更新到同版；未安装好友可继续正常加入。
 
-本次包 ID、目录、存档格式版本与六手动＋一个自动档不变，无需搬迁。删除模组不会主动删除独立存档，存档面板「删除档位」会删除主档和备份。旧档未记录的数据无法补回，应在现场正确时重新保存。详见 [升级说明](../../docs/installation.md)。
+本次包 ID、目录、存档格式版本与六手动＋一个自动档不变，无需搬迁。删除模组不会主动删除独立存档，存档面板「删除档位」会删除主档和备份。旧档未记录的数据无法补回，应在现场正确时重新保存。详见 [Demo 历史升级说明](https://github.com/LS3213/Mayday-Mod-Manager/blob/fc64c4279e5768c8183915adba3225d791d73b64/docs/installation.md)。
 
 ## 验证边界与已知限制
 

@@ -1,11 +1,12 @@
-# 模组目录
+# 模组目录与历史归档
 
-管理器提供统一加载环境；功能模组按需安装、分别更新。这里只列出已在本仓库发布或明确收录的项目。
+当前管理器为 **Mayday Airways 正式版 2.0.1**。[下载安装包](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.0.1) · [开发者迁移指南](../docs/demo-to-mono.md)
 
-| ID | 名称 | 当前版本 | 作者 | 状态 | 页面 |
-| --- | --- | --- | --- | --- | --- |
-| `mayday-save` | 存档管理 | 0.6.55 | lansi | 测试版 | [说明与下载](mayday-save/README.md) |
+## 旧 Demo 发布
 
-管理器自身版本：**1.2.6**，[下载管理器](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v1.2.6)。管理器本身不作为普通功能包导入。
+| 项目 | 最后归档版本 | 页面 |
+| --- | --- | --- |
+| Demo 模组管理器 | 1.2.6 | [历史 Release](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v1.2.6) |
+| 存档管理 `mayday-save` | 0.6.55 | [历史说明与下载](mayday-save/README.md) |
 
-未来新增模组使用独立 ID、说明目录和 Release 标签。欢迎按 [收录说明](../CONTRIBUTING.md) 提交。
+正式版请使用游戏自带的存档功能。欢迎作者按 [收录说明](../CONTRIBUTING.md) 提交已验证的正式版模组。

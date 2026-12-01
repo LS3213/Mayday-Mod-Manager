@@ -1,76 +1,28 @@
 # Mayday 模组管理器
 
-**统一安装入口，让 Mayday Airways Demo 的模组更容易安装、管理和分享。**
+**为 Mayday Airways Steam 正式版提供统一的模组安装、启停和打包规范。**
 
-作者：**lansi** · QQ 交流群：**974731412**
+作者 **lansi** · QQ 交流群 **974731412**
 
-这是 Mayday 模组管理器的发布与适配仓库，同时收录配套模组。管理器是项目核心，存档管理是首个独立发布的功能模组，未来其他模组也将沿用同一套目录、包规范与发布方式。
+适用于 **Windows x64**。2.0.1 已在 Steam 正式版 1.0（Build 27058145，Unity Mono）验证。项目由社区维护，与游戏开发者无隶属关系。
 
-适用于 **Windows x64 版 Mayday Airways Demo**。这是非官方社区项目，与游戏开发者无隶属关系；当前发布版本仍属测试版。
+## 下载与安装
 
-## 下载
+**[下载正式版管理器 2.0.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.0.1/Mayday-MOD-Manager-Full-2.0.1.zip)** · [版本说明](release-notes/manager-v2.0.1.md) · [所有发布](https://github.com/LS3213/Mayday-Mod-Manager/releases)
 
-| 项目 | 当前版本 | 用途 | 下载与说明 |
-| --- | --- | --- | --- |
-| **模组管理器** | **1.2.6** | 提供统一加载环境及添加、启用、关闭、删除界面 | [下载管理器安装包](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v1.2.6/Mayday-MOD-Manager-1.2.6.zip) · [版本说明](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v1.2.6) |
-| 存档管理 | 0.6.55 | 六个手动档＋机场结算自动档，支持房主单装与混合联机，队友携带个人物品跟随归队 | [下载存档模组](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/mayday-save-v0.6.55/Mayday-Save-0.6.55.maydaymod) · [使用说明](mods/mayday-save/README.md) |
+1. 退出游戏，在 Steam 中打开 Mayday Airways 的游戏目录。
+2. 解压 Release 附件 `Mayday-MOD-Manager-Full-2.0.1.zip`，使 `version.dll` 与 `MaydayAirways.exe` 同级。包内自带 MelonLoader 0.7.3 和 Mono 运行环境补丁。
+3. 从 Steam 启动游戏，在主菜单「设置」旁打开 **MOD 管理**。用「添加 MOD」选择为正式版制作的 `.maydaymod` 或 `.zip`，启用后重启游戏。关闭和删除也在重启后生效。
 
-[所有发布版本](https://github.com/LS3213/Mayday-Mod-Manager/releases) · [模组目录](mods/README.md) · [安装与升级](docs/installation.md) · [开发者适配规范](docs/package-format.md) · [常见问题](docs/faq.md)
+已有加载器、需要升级或启动后找不到入口时，请看 [安装与升级](docs/installation.md) 和 [常见问题](docs/faq.md)。
 
-**普通玩家下载 Release 的附件即可。GitHub 的「Code → Download ZIP」或 Release 自动生成的「Source code」不是安装包。** 管理器与功能模组分别下载，管理器不会自动安装存档模组。
+## 模组开发
 
-## 管理器能做什么
+- [Demo IL2CPP 模组迁移到正式版 Mono](docs/demo-to-mono.md)，含最小加载探针、常见 API 对照、数据迁移建议和验收清单。
+- [v1 包结构及限制](docs/package-format.md) · [清单示例](examples/example-flight/manifest.json) · [模组收录与反馈](CONTRIBUTING.md)。
 
-- 在主菜单「设置」右侧提供 **MOD 管理** 入口。
-- 导入符合规范的 `.maydaymod` / `.zip` 包，查看名称、版本、本次加载状态及下次启动状态。
-- 通过界面启用、关闭或删除已导入的模组，**重启游戏后生效**。
-- 将模组包分别放在 `Mods/MaydayPkg.<id>/`，按包管理文件。
-- 安装包包含 MelonLoader 0.7.3 与 .NET 6 运行时，无需另装 .NET SDK；默认隐藏控制台，没有额外模组热键。
+## 历史发布
 
-管理器仅管理经「添加 MOD」导入的包。手动放入 `Mods`、`Plugins`、`UserLibs` 的其他 DLL 不在管理范围内。当前没有热加载、在线模组商店、自动下载依赖或一键更新功能。
+正式版自带存档。旧版 Demo 管理器及存档模组作为历史发布保留，适用范围见 [模组目录与归档](mods/README.md)。
 
-## 三步开始使用
-
-1. **装管理器：** 退出游戏，将管理器安装包解压到游戏根目录，使 `version.dll` 与 `MaydayAirways.exe` 同级。首次加载需要生成本机互操作程序集，请保持联网并耐心等待。
-2. **添加模组：** 从 Steam 启动游戏，打开「MOD 管理」→「添加 MOD」，选择下载的模组包。添加后默认关闭。
-3. **启用并重启：** 点击对应模组的「启用」，重启游戏。以存档模组为例，重启后主菜单会出现「存档管理」。
-
-已有加载器或手动安装的同名模组时，先阅读 [完整安装说明](docs/installation.md)，避免重复安装。
-
-## 配套模组：存档管理
-
-**0.6.55 支持房主单装与混合联机：** 只有房主安装也能保存公共世界及自己的进度。其他玩家未装、版本不同或尚未同步，不再阻止保存；只有要记录个人背包、装备和本人状态的好友需要安装同版并完成同步。[本次说明](release-notes/mayday-save-v0.6.55.md)。
-
-**0.6.54 累计修复：** 登机、到达、下机和周转阶段的乘客／行李漏记，读取后房主端乘客反坐，空中保存的赌场机场关联报错，以及机场物品尚未恢复时重存丢失历史筹码。[查看本次更新](release-notes/mayday-save-v0.6.54.md)。
-
-航班飞到一半也可以手动保存，下次从主菜单「存档管理」继续。原来的「开始游戏」仍然开新局。
-
-目前提供 **6 个手动档位＋1 个独立自动档**，每次机场结算完成后自动更新最新一份，手动档独立保存。已接入飞机位置与飞行状态、资金和升级、座椅布局、机身喷漆及喷涂进度、客舱与机场物品、行李、乘客行为、天气、地勤及结算等主要状态。游戏中通过机长／暂停菜单的「存档管理」保存；主菜单读取时可以选择单人模式或 Steam 好友房间。
-
-**0.6.52 累计补齐 P6～P10：** 飞机维修与点火、物品使用中途、饮料推车／垃圾桶／广播警报、机场轮盘与老虎机、披风 Boss 的战斗与奖励状态。具体范围见 [版本说明](release-notes/mayday-save-v0.6.52.md)。
-
-**队友归队规则：** 按 Steam 身份保留各自的背包、快捷栏和已支持的穿戴装备；离线玩家的记录继续随本局保存。原队友回来时出现在房主当前附近，无论房主在飞机还是机场，不再回到旧坐标或继续旧攀爬、旧座位等动作。离线前更新的个人物品先在内存留存，之后需手动保存或等机场结算自动保存才能写盘；没有退出自动保存。
-
-**自动档仅在机场结算后更新，没有云存档。** 手动与结算自动保存都只收集房主及已完成 **0.6.55** 同版同步的玩家个人状态；未参与者跳过，已参与者真正同步失败时提示失败并保留旧档。以前保存的个人记录不因玩家暂时未装而删除，重新装好并同步后再恢复。已完成本机三进程 LAN 混合安装定向验证，真实 Steam 多账号与公网环境仍待验证。部分测试环境出现过退出异常，原因仍在排查。升级前请备份存档，当前覆盖及验证不等于已证明所有状态和组合均无遗漏。
-
-详见 [存档功能、操作步骤与已知限制](mods/mayday-save/README.md) 及 [联机存档说明](docs/save-multiplayer.md)。
-
-## 邀请开发者采用统一包规范
-
-希望社区逐步形成 **统一加载环境、统一打包格式、统一管理入口** 的习惯。玩家不必反复复制 DLL，作者也可以把精力放在自己的模组功能上。
-
-使用现有 MelonLoader 模组开发方式即可，**无需额外引用管理器 DLL**。提供固定 ID、名称与版本，将程序集按 `Mods`、`Plugins`、`UserLibs` 分类打包，就能由管理器导入。加载器和 .NET 运行时无需在每个功能包里重复携带；模组自己的依赖仍需随包提供。
-
-- [包格式与限制](docs/package-format.md)
-- [示例 manifest.json](examples/example-flight/manifest.json)
-- [新模组收录方式](CONTRIBUTING.md)
-
-这是一套社区适配倡议，不代表所有现有模组已适配或所有组合已验证兼容。欢迎开发者提出实际需求、提交模组收录和文档改进。
-
-## 反馈与后续发布
-
-有问题可以 [提交 Issue](https://github.com/LS3213/Mayday-Mod-Manager/issues/new/choose)，或加入 QQ 交流群 **974731412**。反馈时请说明游戏版本、管理器／模组版本、单人或联机、复现步骤及预期结果。日志可能包含 Steam 标识和本机路径，分享前请自行去除个人信息。
-
-本仓库按产品独立发布：管理器使用 `manager-v版本号`，功能模组使用 `模组ID-v版本号`。更新一个模组不会要求其他模组跟着改版本。未来新增模组先加入 [模组目录](mods/README.md)，再发布自己的 Release。
-
-本仓库主要存放发布说明、使用文档、适配规范与示例，**不包含游戏本体、玩家存档或本机生成的游戏程序集**。第三方组件遵循各自许可证，详见 [第三方说明](THIRD_PARTY_NOTICES.md)。
+报告问题时请提供游戏 Build、管理器和模组版本及复现步骤。分享 `MelonLoader/Latest.log` 前请去除 Steam 标识和本机个人路径。[提交 Issue](https://github.com/LS3213/Mayday-Mod-Manager/issues/new/choose) · [第三方说明](THIRD_PARTY_NOTICES.md)

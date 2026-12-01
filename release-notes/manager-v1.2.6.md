@@ -1,5 +1,7 @@
 # Mayday 模组管理器 1.2.6（测试版）
 
+> 历史发布，适用于原 Demo。Steam 正式版见 [2.0.1 安装说明](../docs/installation.md)。
+
 作者：lansi · QQ 交流群：974731412。
 
 本仓库以模组管理器为主，配套模组独立发布。完整使用说明与后续模组目录见 [仓库主页](https://github.com/LS3213/Mayday-Mod-Manager)。
@@ -23,7 +25,7 @@
 
 ## 升级与限制
 
-1.2.2～1.2.5 用户退出后仅覆盖 `Mods/Mayday.PackageManager.dll`。更早版本见 [安装与升级](https://github.com/LS3213/Mayday-Mod-Manager/blob/main/docs/installation.md)。保留已有包目录与自己的数据。
+1.2.2～1.2.5 用户退出后仅覆盖 `Mods/Mayday.PackageManager.dll`。更早版本见 [Demo 安装与升级归档](https://github.com/LS3213/Mayday-Mod-Manager/blob/fc64c4279e5768c8183915adba3225d791d73b64/docs/installation.md)。保留已有包目录与自己的数据。
 
 仅管理通过界面导入的包，无在线商店、自动更新、热加载或自动下载依赖。同 ID 更新需先删除旧包并重启，再导入新版。当前发布文件完成包结构与校验核对，尚未在另一台全新电脑完成首次安装验证。游戏更新可能影响兼容性。
 
