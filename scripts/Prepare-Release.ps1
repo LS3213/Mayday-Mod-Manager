@@ -53,8 +53,11 @@ if (!$SaveOnly) {
                 if (!$zip.GetEntry($name)) { throw "管理器 ZIP 缺少 $name" }
             }
         }
+        if ([version]$managerVersion -ge [version]'2.2.0' -and !$zip.GetEntry('MaydayPackageUpdater.exe')) {
+            throw '管理器 ZIP 缺少 MaydayPackageUpdater.exe'
+        }
         $unexpected = $zip.Entries | Where-Object {
-            $_.FullName -notmatch '^(README\.md$|Localization-API\.md$|version\.dll$|Mods/Mayday\.PackageManager\.dll$|UserData/Loader\.cfg$|UserLibs/Mayday\.Localization\.dll$|MelonLoader/(net35/|Documentation/|Dependencies/(MonoBleedingEdgePatches/|NetStandardPatches/|SupportModules/Mono\.dll$)))' -or
+            $_.FullName -notmatch '^(README\.md$|Localization-API\.md$|version\.dll$|MaydayPackageUpdater\.exe$|Mods/Mayday\.PackageManager\.dll$|UserData/Loader\.cfg$|UserLibs/Mayday\.Localization\.dll$|MelonLoader/(net35/|Documentation/|Dependencies/(MonoBleedingEdgePatches/|NetStandardPatches/|SupportModules/Mono\.dll$)))' -or
             $_.FullName -match '(^|/)\.\.(/|$)|[\\:]|(^|/)(Logs|saves)/|\.(log|bak)$'
         }
         if ($unexpected) {

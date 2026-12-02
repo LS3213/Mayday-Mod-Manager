@@ -2,9 +2,9 @@
 
 [English](en.md) · **Türkçe** · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Windows x64 üzerinde Mayday Airways’in Steam tam sürümü (Unity Mono) için modları kurup yönetin. 2.1.1, oyunun 1.0 sürümünde (Steam yapı numarası 27058145) test edildi. Pakette MelonLoader 0.7.3 bulunur ve Mono ortam yaması etkindir.
+Windows x64 üzerinde Mayday Airways’in Steam tam sürümü (Unity Mono) için modları kurup yönetin. 2.2.0, oyunun 1.0 sürümünde (Steam yapı numarası 27058145) test edildi. Pakette MelonLoader 0.7.3 bulunur ve Mono ortam yaması etkindir.
 
-**[2.1.1 kurulum paketini indir](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Sürüm notları ve sağlama toplamı](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
+**[2.2.0 kurulum paketini indir](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.2.0/Mayday-MOD-Manager-Full-2.2.0.zip)** · [Sürüm notları ve sağlama toplamı](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.2.0)
 
 ## Kurulum
 
@@ -12,6 +12,8 @@ Windows x64 üzerinde Mayday Airways’in Steam tam sürümü (Unity Mono) için
 2. Sürüm ZIP dosyasını `version.dll` ile `MaydayAirways.exe` aynı dizinde olacak şekilde açın. Mevcut `UserData/Loader.cfg` dosyasını yedekleyin ve ayarları birleştirirken `mono_bleeding_edge_environment_patches = true` değerini koruyun.
 3. Oyunu Steam’den başlatıp **Ayarlar** altındaki **Mod Yöneticisi**’ni açın. **Mod Ekle** ile tam sürüm için hazırlanmış bir `.maydaymod` veya `.zip` seçin.
 4. Yeni paketler kapalı olarak eklenir. Paketi etkinleştirip oyunu yeniden başlatın. Kapatma ve silme de yeniden başlatınca uygulanır.
+
+Yeni paketi indirin. Yüklü modun yanındaki **Güncelle** düğmesine basıp dosyayı seçin. Ardından **Çıkışta güncelle** veya **Güncelle ve yeniden başlat** seçeneğini kullanın. Modun etkinlik durumu korunur. Yeniden başlatmadan önce oyununuzu kaydedin.
 
 ## Oyun dili ve mod API’si
 

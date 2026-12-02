@@ -2,9 +2,9 @@
 
 **English** · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Install and manage mods for the Steam full release of Mayday Airways on Windows x64 (Unity Mono). Version 2.1.1 was tested on game 1.0, Steam Build 27058145. It bundles MelonLoader 0.7.3 with the Mono environment patch enabled.
+Install and manage mods for the Steam full release of Mayday Airways on Windows x64 (Unity Mono). Version 2.2.0 was tested on game 1.0, Steam Build 27058145. It bundles MelonLoader 0.7.3 with the Mono environment patch enabled.
 
-**[Download the 2.1.1 installer](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Release notes and checksum](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
+**[Download the 2.2.0 installer](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.2.0/Mayday-MOD-Manager-Full-2.2.0.zip)** · [Release notes and checksum](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.2.0)
 
 ## Installation
 
@@ -12,6 +12,10 @@ Install and manage mods for the Steam full release of Mayday Airways on Windows 
 2. Extract the release ZIP into that folder so `version.dll` sits beside `MaydayAirways.exe`. Back up an existing `UserData/Loader.cfg` before merging settings. Keep `mono_bleeding_edge_environment_patches = true`.
 3. Start from Steam and open **Mod Manager** below **Settings**. Use **Add Mod** to select a `.maydaymod` or `.zip` built for the full release.
 4. Newly imported packages start disabled. Enable a package and restart the game. Disabling and deleting also take effect on restart.
+
+Download the new package. Select **Update** next to the installed mod, choose the file, then select **Update when I quit** or **Update and restart**. The mod keeps its enabled or disabled state. Save your game before restarting.
+
+To upgrade from 2.1.1, close the game, replace `Mods/Mayday.PackageManager.dll`, and put `MaydayPackageUpdater.exe` next to `MaydayAirways.exe`.
 
 ## Game language and mod API
 

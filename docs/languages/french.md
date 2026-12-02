@@ -2,9 +2,9 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · **Français** · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Installez et gérez les mods pour la version complète de Mayday Airways sur Steam, sous Windows x64 (Unity Mono). La version 2.1.1 a été testée sur le jeu 1.0, build Steam 27058145. MelonLoader 0.7.3 est inclus et le correctif d’environnement Mono est activé.
+Installez et gérez les mods pour la version complète de Mayday Airways sur Steam, sous Windows x64 (Unity Mono). La version 2.2.0 a été testée sur le jeu 1.0, build Steam 27058145. MelonLoader 0.7.3 est inclus et le correctif d’environnement Mono est activé.
 
-**[Télécharger le programme d’installation 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Notes de version et somme de contrôle](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
+**[Télécharger le programme d’installation 2.2.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.2.0/Mayday-MOD-Manager-Full-2.2.0.zip)** · [Notes de version et somme de contrôle](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.2.0)
 
 ## Installation
 
@@ -12,6 +12,8 @@ Installez et gérez les mods pour la version complète de Mayday Airways sur Ste
 2. Extrayez le ZIP de la version dans ce dossier. `version.dll` doit être à côté de `MaydayAirways.exe`. Sauvegardez `UserData/Loader.cfg` s’il existe déjà et conservez `mono_bleeding_edge_environment_patches = true` en fusionnant les réglages.
 3. Lancez le jeu depuis Steam. Ouvrez **Gestion des mods** sous **Paramètres**. Utilisez **Ajouter un mod** pour sélectionner un `.maydaymod` ou un `.zip` prévu pour la version complète.
 4. Les paquets importés sont initialement désactivés. Activez le paquet et relancez le jeu. La désactivation et la suppression prennent aussi effet au redémarrage.
+
+Téléchargez le nouveau paquet. Cliquez sur **Mettre à jour** à côté du mod installé, choisissez le fichier, puis sélectionnez **Mettre à jour en quittant** ou **Mettre à jour et relancer**. Le mod conserve son état d’activation. Sauvegardez votre partie avant de relancer le jeu.
 
 ## Langue du jeu et API des mods
 

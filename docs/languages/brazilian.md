@@ -2,9 +2,9 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · **Português (Brasil)** · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Instale e gerencie mods para a versão completa de Mayday Airways no Steam em Windows x64 (Unity Mono). A versão 2.1.1 foi testada no jogo 1.0, compilação do Steam 27058145. Inclui MelonLoader 0.7.3 com o patch para o ambiente Mono ativado.
+Instale e gerencie mods para a versão completa de Mayday Airways no Steam em Windows x64 (Unity Mono). A versão 2.2.0 foi testada no jogo 1.0, compilação do Steam 27058145. Inclui MelonLoader 0.7.3 com o patch para o ambiente Mono ativado.
 
-**[Baixar o instalador 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Notas da versão e soma de verificação](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
+**[Baixar o instalador 2.2.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.2.0/Mayday-MOD-Manager-Full-2.2.0.zip)** · [Notas da versão e soma de verificação](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.2.0)
 
 ## Instalação
 
@@ -12,6 +12,8 @@ Instale e gerencie mods para a versão completa de Mayday Airways no Steam em Wi
 2. Extraia o ZIP da versão nessa pasta, deixando `version.dll` ao lado de `MaydayAirways.exe`. Faça uma cópia de `UserData/Loader.cfg` se já existir e preserve `mono_bleeding_edge_environment_patches = true` ao mesclar a configuração.
 3. Abra o jogo pelo Steam e acesse **Gerenciador de mods** abaixo de **Configurações**. Use **Adicionar mod** para selecionar um `.maydaymod` ou `.zip` feito para a versão completa.
 4. Os pacotes importados começam desativados. Ative o pacote e reinicie o jogo. A desativação e a exclusão também são aplicadas ao reiniciar.
+
+Baixe o pacote novo. Clique em **Atualizar** ao lado do mod instalado, escolha o arquivo e selecione **Atualizar ao sair** ou **Atualizar e reiniciar**. O mod mantém seu estado de ativação. Salve o jogo antes de reiniciar.
 
 ## Idioma do jogo e API para mods
 

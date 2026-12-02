@@ -2,9 +2,9 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · **Español** · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Instala y administra mods para la versión completa de Mayday Airways en Steam para Windows x64 (Unity Mono). La versión 2.1.1 se probó en el juego 1.0, compilación de Steam 27058145. Incluye MelonLoader 0.7.3 con el parche de entorno Mono activado.
+Instala y administra mods para la versión completa de Mayday Airways en Steam para Windows x64 (Unity Mono). La versión 2.2.0 se probó en el juego 1.0, compilación de Steam 27058145. Incluye MelonLoader 0.7.3 con el parche de entorno Mono activado.
 
-**[Descargar el instalador 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Notas de la versión y suma de comprobación](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
+**[Descargar el instalador 2.2.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.2.0/Mayday-MOD-Manager-Full-2.2.0.zip)** · [Notas de la versión y suma de comprobación](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.2.0)
 
 ## Instalación
 
@@ -12,6 +12,8 @@ Instala y administra mods para la versión completa de Mayday Airways en Steam p
 2. Extrae el ZIP de la publicación en esa carpeta. `version.dll` debe quedar junto a `MaydayAirways.exe`. Si ya tienes `UserData/Loader.cfg`, guarda una copia y conserva `mono_bleeding_edge_environment_patches = true` al combinar los ajustes.
 3. Inicia el juego desde Steam y abre **Gestor de mods** debajo de **Ajustes**. Usa **Añadir mod** para elegir un `.maydaymod` o `.zip` preparado para la versión completa.
 4. Los paquetes recién importados empiezan desactivados. Activa el paquete y reinicia el juego. La desactivación y la eliminación también se aplican al reiniciar.
+
+Descarga el paquete nuevo. Pulsa **Actualizar** junto al mod instalado, elige el archivo y selecciona **Actualizar al salir** o **Actualizar y reiniciar**. Se conserva el estado del mod. Guarda la partida antes de reiniciar.
 
 ## Idioma del juego y API de mods
 
