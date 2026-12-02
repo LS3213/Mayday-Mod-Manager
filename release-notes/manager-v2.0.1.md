@@ -11,7 +11,7 @@
 
 ## 安装
 
-退出游戏，将 `Mayday-MOD-Manager-Full-2.0.1.zip` 解压到 **Mayday Airways** 游戏根目录，使 `version.dll` 与 `MaydayAirways.exe` 同级。从 Steam 启动后，在主菜单的「设置」旁打开「MOD 管理」。详见 [安装与升级](../docs/installation.md)。
+退出游戏，将 `Mayday-MOD-Manager-Full-2.0.1.zip` 解压到 **Mayday Airways** 游戏根目录，使 `version.dll` 与 `MaydayAirways.exe` 同级。从 Steam 启动后，在主菜单的「设置」旁打开「MOD 管理」。详见 [2.0.1 安装与升级](https://github.com/LS3213/Mayday-Mod-Manager/blob/de78460bfc04abbd40f6e7fccd856a073ac2d75a/docs/installation.md)。
 
 如果你是模组开发者，请参阅 [Demo 模组迁移指南](../docs/demo-to-mono.md)，按正式版程序集重新编译和核对功能。
 

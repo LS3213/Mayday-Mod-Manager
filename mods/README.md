@@ -1,6 +1,6 @@
 # 模组目录与历史归档
 
-当前管理器为 **Mayday Airways 正式版 2.0.1**。[下载安装包](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.0.1) · [开发者迁移指南](../docs/demo-to-mono.md)
+当前管理器为 **Mayday Airways 正式版 2.1.0**。[下载安装包](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0) · [开发者迁移指南](../docs/demo-to-mono.md) · [统一语言 API](../docs/localization-api.md)
 
 ## 旧 Demo 发布
 

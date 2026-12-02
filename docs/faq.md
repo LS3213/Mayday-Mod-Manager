@@ -2,7 +2,7 @@
 
 ## 我该下载哪个文件？
 
-使用 [2.0.1 Release](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.0.1) 的 `Mayday-MOD-Manager-Full-2.0.1.zip` 安装管理器。功能模组的 `.maydaymod` 由游戏中的「添加 MOD」导入。详见 [安装步骤](installation.md)。
+使用 [2.1.0 Release](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0) 的 `Mayday-MOD-Manager-Full-2.1.0.zip` 安装管理器。功能模组的 `.maydaymod` 由游戏中的「添加 MOD」导入。详见 [安装步骤](installation.md)。
 
 ## 需要自行安装加载器或 .NET 6 吗？
 
@@ -15,6 +15,10 @@
 ## 启用后为什么没有立刻出现功能？
 
 启用、关闭和删除都在重启后生效。新导入的包默认关闭。更新同 ID 的模组时，先备份其数据，删除旧包并重启，再添加和启用新版。
+
+## 管理器和模组的语言怎么切换？
+
+从游戏设置切换语言，管理器会随之刷新。接入统一语言 API 的模组可按自身支持的语言同步切换，缺少译文时使用该模组的默认语言。开发者可查阅 [语言 API](localization-api.md)。
 
 ## Demo 模组或旧存档怎么处理？
 

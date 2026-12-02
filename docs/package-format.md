@@ -1,6 +1,6 @@
 # 正式版模组包格式 v1
 
-本规范适用于正式版管理器 2.0.1，提供 MelonLoader 0.7.3 的 Mono 加载环境。模组作者引用正式版游戏程序集和 MelonLoader，独立发布自己的 DLL。旧 Demo 项目参阅 [迁移指南](demo-to-mono.md)。
+本规范适用于正式版管理器 2.1.0，提供 MelonLoader 0.7.3 的 Mono 加载环境。模组作者引用正式版游戏程序集和 MelonLoader，独立发布自己的 DLL。旧 Demo 项目参阅 [迁移指南](demo-to-mono.md)。
 
 ## 包结构
 
@@ -38,6 +38,8 @@ UserLibs/
 V1 接受三个目录内面向 Mono 的托管 DLL，文件名必须与程序集名一致。音频等资源请嵌入 DLL，模组自己的第三方依赖随包提供。管理器会拒绝常见 IL2CPP 或 .NET Core 程序集引用，同名依赖需由作者协调版本。
 
 游戏 DLL 与 MelonLoader 仅参与编译。发布包应包含模组本身和运行所需的额外依赖。
+
+使用 [统一语言 API](localization-api.md) 时，把管理器提供的 `UserLibs/Mayday.Localization.dll` 加为编译引用，并在版本说明标注需要管理器 2.1.0 或更高版本。该 DLL 由管理器统一提供。
 
 每包最多 128 条 ZIP 条目，压缩后与解压后总大小均限制 256 MiB。
 

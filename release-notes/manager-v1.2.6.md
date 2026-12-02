@@ -1,6 +1,6 @@
 # Mayday 模组管理器 1.2.6（测试版）
 
-> 历史发布，适用于原 Demo。Steam 正式版见 [2.0.1 安装说明](../docs/installation.md)。
+> 历史发布，适用于原 Demo。Steam 正式版见 [当前安装说明](../docs/installation.md)。
 
 作者：lansi · QQ 交流群：974731412。
 

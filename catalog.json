@@ -4,15 +4,29 @@
   "repository": "https://github.com/LS3213/Mayday-Mod-Manager",
   "manager": {
     "name": "Mayday 模组管理器",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "author": "lansi",
     "channel": "release",
-    "tag": "manager-v2.0.1",
-    "download": "https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.0.1/Mayday-MOD-Manager-Full-2.0.1.zip",
-    "sha256": "fb1ca5050f30160cd9524f6d1dccbe1ed5ef4309bb9b546995261abb9969f3db",
+    "tag": "manager-v2.1.0",
+    "download": "https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip",
+    "sha256": "c79e680ed971ce76e8bbd25eae95c53334eb38c49a5ae199e0be178fbeef1020",
     "documentation": "docs/installation.md",
     "game": "Mayday Airways",
-    "testedSteamBuild": 27058145
+    "testedSteamBuild": 27058145,
+    "languages": [
+      "en",
+      "tr",
+      "schinese",
+      "russian",
+      "spanish",
+      "brazilian",
+      "german",
+      "french",
+      "japanese",
+      "koreana",
+      "polish"
+    ],
+    "localizationApi": "docs/localization-api.md"
   },
   "mods": [
     {

@@ -5,7 +5,7 @@
 ## 重新建立编译引用
 
 1. 从旧项目创建正式版移植分支，保留旧版源码、发布包、配置及测试存档样本。
-2. 安装正式版管理器 2.0.1，引用正式版 `MaydayAirways_Data/Managed/Assembly-CSharp.dll`、项目实际使用的 Unity/TMP 模块和 `MelonLoader/net35/MelonLoader.dll`。若用 Harmony，引用安装包的 `MelonLoader/net35/0Harmony.dll`。游戏 DLL 只参与编译。
+2. 安装正式版管理器，引用正式版 `MaydayAirways_Data/Managed/Assembly-CSharp.dll`、项目实际使用的 Unity/TMP 模块和 `MelonLoader/net35/MelonLoader.dll`。若用 Harmony，引用安装包的 `MelonLoader/net35/0Harmony.dll`。游戏 DLL 只参与编译。
 3. 移除旧 `Il2CppAssemblies`、`Il2CppInterop.Runtime`、`Il2Cppmscorlib` 和旧 `MelonLoader/net6` 引用。检查主 DLL 与所有 `Plugins`、`UserLibs` 依赖，确保它们能在游戏的 Mono 环境运行。卸掉针对 .NET 6+ CoreCLR 的依赖或换成兼容版本。可以先用正式版安装包内 `MelonLoader/Dependencies/MonoBleedingEdgePatches` 里的 Mono 框架程序集编译最小探针。
 4. 先验证一个最小的 `MelonMod`。正式版管理器会检查 DLL 的运行时引用并拒绝常见的 IL2CPP 或 .NET Core 产物。导入通过后，仍需实际启动验证游戏 API 和功能。
 
@@ -38,6 +38,8 @@ public sealed class MonoProbe : MelonMod
 | 联机消息、玩家标识及房主状态 | 重新确认消息注册和主客机职责。若支持混合安装，验证未安装、版本不同、重连和断开场景，并在发布说明列出实际测试组合。 |
 
 先迁移计算与配置，再迁移菜单、场景和联机集成。对依赖游戏内部接口的功能，保留一份旧目标、正式版目标、验证场景的对照表。
+
+需要跟随游戏语言的模组可以接入管理器 2.1.0 的 [统一语言 API](localization-api.md)，按实际提供的译文和默认语言选择回退。
 
 ## 玩家数据和存档
 
