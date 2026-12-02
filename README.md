@@ -6,15 +6,15 @@
 
 作者 **lansi** · QQ 交流群 **974731412**
 
-适用于 **Windows x64**。2.1.0 已在 Steam 正式版 1.0（Build 27058145，Unity Mono）验证。管理器覆盖游戏支持的 11 种语言，跟随游戏设置即时切换。项目由社区维护，与游戏开发者无隶属关系。
+适用于 **Windows x64**。2.1.1 已在 Steam 正式版 1.0（Build 27058145，Unity Mono）验证。管理器覆盖游戏支持的 11 种语言，跟随游戏设置即时切换。项目由社区维护，与游戏开发者无隶属关系。
 
 ## 下载与安装
 
-**[下载正式版管理器 2.1.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [版本说明](release-notes/manager-v2.1.0.md) · [所有发布](https://github.com/LS3213/Mayday-Mod-Manager/releases)
+**[下载正式版管理器 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [版本说明](release-notes/manager-v2.1.1.md) · [所有发布](https://github.com/LS3213/Mayday-Mod-Manager/releases)
 
 1. 退出游戏，在 Steam 中打开 Mayday Airways 的游戏目录。
-2. 解压 Release 附件 `Mayday-MOD-Manager-Full-2.1.0.zip`，使 `version.dll` 与 `MaydayAirways.exe` 同级。包内自带 MelonLoader 0.7.3 和 Mono 运行环境补丁。
-3. 从 Steam 启动游戏，在主菜单「设置」旁打开 **MOD 管理**。用「添加 MOD」选择为正式版制作的 `.maydaymod` 或 `.zip`，启用后重启游戏。关闭和删除也在重启后生效。
+2. 解压 Release 附件 `Mayday-MOD-Manager-Full-2.1.1.zip`，使 `version.dll` 与 `MaydayAirways.exe` 同级。包内自带 MelonLoader 0.7.3 和 Mono 运行环境补丁。
+3. 从 Steam 启动游戏，在主菜单「设置」下方、「退出」上方打开 **MOD 管理**。用「添加 MOD」选择为正式版制作的 `.maydaymod` 或 `.zip`，启用后重启游戏。关闭和删除也在重启后生效。
 
 已有加载器、需要升级或启动后找不到入口时，请看 [安装与升级](docs/installation.md) 和 [常见问题](docs/faq.md)。
 
@@ -26,11 +26,13 @@
 
 ## 界面截图
 
+![2.1.1 主菜单中的 MOD 管理按钮，位于设置与退出之间](assets/screenshots/manager-menu-2.1.1.png)
+
 | 简体中文 | English |
 | --- | --- |
 | ![正式版管理器简体中文界面，已加载示例模组](assets/screenshots/manager-schinese.png) | ![English Mod Manager panel with a sample mod loaded](assets/screenshots/manager-en.png) |
 
-截图来自正式版 2.1.0 测试副本，列表中是用于演示的语言 API 示例模组。
+中英文管理面板截图来自 2.1.0 测试副本，列表中是用于演示的语言 API 示例模组。
 
 ## 历史发布
 

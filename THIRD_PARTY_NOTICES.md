@@ -2,7 +2,7 @@
 
 本项目由社区维护。Mayday Airways 的游戏程序和资源归各自权利人所有。
 
-## 正式版管理器 2.1.0
+## 正式版管理器 2.1.1
 
 安装包包含官方 MelonLoader 0.7.3 Windows x64 发布包中的 Mono 组件，二进制与上游一致。管理器提供自己的 `UserData/Loader.cfg`，默认启用加载器内置的 Mono 环境补丁。上游包及 SHA-256 见 [MelonLoader 0.7.3](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3)。
 

@@ -1,6 +1,6 @@
 # 正式版模组包格式 v1
 
-本规范适用于正式版管理器 2.1.0，提供 MelonLoader 0.7.3 的 Mono 加载环境。模组作者引用正式版游戏程序集和 MelonLoader，独立发布自己的 DLL。旧 Demo 项目参阅 [迁移指南](demo-to-mono.md)。
+本规范适用于正式版管理器 2.1.1，提供 MelonLoader 0.7.3 的 Mono 加载环境。模组作者引用正式版游戏程序集和 MelonLoader，独立发布自己的 DLL。旧 Demo 项目参阅 [迁移指南](demo-to-mono.md)。
 
 ## 包结构
 

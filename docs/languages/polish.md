@@ -2,15 +2,15 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · **Polski**
 
-Instaluj i zarządzaj modami dla pełnej wersji Mayday Airways na Steamie w systemie Windows x64 (Unity Mono). Wersję 2.1.0 sprawdzono z grą 1.0, kompilacja Steam 27058145. Pakiet zawiera MelonLoader 0.7.3 z włączoną poprawką środowiska Mono.
+Instaluj i zarządzaj modami dla pełnej wersji Mayday Airways na Steamie w systemie Windows x64 (Unity Mono). Wersję 2.1.1 sprawdzono z grą 1.0, kompilacja Steam 27058145. Pakiet zawiera MelonLoader 0.7.3 z włączoną poprawką środowiska Mono.
 
-**[Pobierz instalator 2.1.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [Informacje o wydaniu i suma kontrolna](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0)
+**[Pobierz instalator 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Informacje o wydaniu i suma kontrolna](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
 
 ## Instalacja
 
 1. Zamknij grę. Na Steamie otwórz Mayday Airways → Zarządzaj → Przeglądaj pliki lokalne.
 2. Rozpakuj ZIP z wydania do tego folderu, aby `version.dll` znalazł się obok `MaydayAirways.exe`. Zrób kopię istniejącego `UserData/Loader.cfg` i zachowaj `mono_bleeding_edge_environment_patches = true` podczas scalania ustawień.
-3. Uruchom grę przez Steam i otwórz **Menedżer modów** obok **Ustawień**. Wybierz **Dodaj mod**, aby wskazać plik `.maydaymod` lub `.zip` dla pełnej wersji gry.
+3. Uruchom grę przez Steam i otwórz **Menedżer modów** pod pozycją **Ustawienia**. Wybierz **Dodaj mod**, aby wskazać plik `.maydaymod` lub `.zip` dla pełnej wersji gry.
 4. Zaimportowane pakiety są początkowo wyłączone. Włącz pakiet i uruchom grę ponownie. Wyłączenie i usunięcie też następuje po ponownym uruchomieniu.
 
 ## Język gry i API dla modów

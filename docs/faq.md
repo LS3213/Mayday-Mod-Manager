@@ -2,7 +2,7 @@
 
 ## 我该下载哪个文件？
 
-使用 [2.1.0 Release](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0) 的 `Mayday-MOD-Manager-Full-2.1.0.zip` 安装管理器。功能模组的 `.maydaymod` 由游戏中的「添加 MOD」导入。详见 [安装步骤](installation.md)。
+使用 [2.1.1 Release](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1) 的 `Mayday-MOD-Manager-Full-2.1.1.zip` 安装管理器。功能模组的 `.maydaymod` 由游戏中的「添加 MOD」导入。详见 [安装步骤](installation.md)。
 
 ## 需要自行安装加载器或 .NET 6 吗？
 

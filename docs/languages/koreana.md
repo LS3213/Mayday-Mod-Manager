@@ -2,15 +2,15 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · **한국어** · [Polski](polish.md)
 
-Windows x64용 Mayday Airways Steam 정식 버전(Unity Mono)의 모드를 설치하고 관리합니다. 2.1.0은 게임 1.0, Steam 빌드 27058145에서 검증했습니다. MelonLoader 0.7.3이 포함되며 Mono 환경 패치는 기본 활성화되어 있습니다.
+Windows x64용 Mayday Airways Steam 정식 버전(Unity Mono)의 모드를 설치하고 관리합니다. 2.1.1은 게임 1.0, Steam 빌드 27058145에서 검증했습니다. MelonLoader 0.7.3이 포함되며 Mono 환경 패치는 기본 활성화되어 있습니다.
 
-**[2.1.0 설치 패키지 다운로드](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [릴리스 노트와 체크섬](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0)
+**[2.1.1 설치 패키지 다운로드](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [릴리스 노트와 체크섬](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
 
 ## 설치
 
 1. 게임을 종료합니다. Steam에서 Mayday Airways → 관리 → 로컬 파일 보기를 엽니다.
 2. 릴리스 ZIP을 해당 폴더에 풀어 `version.dll`이 `MaydayAirways.exe`와 같은 폴더에 있도록 합니다. 기존 `UserData/Loader.cfg`는 백업하고, 설정을 병합할 때 `mono_bleeding_edge_environment_patches = true`를 유지합니다.
-3. Steam에서 게임을 시작하고 **설정** 옆의 **모드 관리자**를 엽니다. **모드 추가**에서 정식 버전용 `.maydaymod` 또는 `.zip`을 선택합니다.
+3. Steam에서 게임을 시작하고 **설정** 아래의 **모드 관리자**를 엽니다. **모드 추가**에서 정식 버전용 `.maydaymod` 또는 `.zip`을 선택합니다.
 4. 새로 가져온 패키지는 비활성 상태입니다. 패키지를 활성화하고 게임을 다시 시작합니다. 비활성화와 삭제도 다시 시작하면 적용됩니다.
 
 ## 게임 언어와 모드 API

@@ -2,15 +2,15 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · **日本語** · [한국어](koreana.md) · [Polski](polish.md)
 
-Windows x64 向けの Steam 製品版 Mayday Airways（Unity Mono）を対象とした MOD 管理ツールです。2.1.0 はゲーム 1.0（Steam ビルド 27058145）で検証済みです。MelonLoader 0.7.3 が同梱され、Mono 環境パッチは有効になっています。
+Windows x64 向けの Steam 製品版 Mayday Airways（Unity Mono）を対象とした MOD 管理ツールです。2.1.1 はゲーム 1.0（Steam ビルド 27058145）で検証済みです。MelonLoader 0.7.3 が同梱され、Mono 環境パッチは有効になっています。
 
-**[2.1.0 インストールパッケージをダウンロード](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [リリースノートとチェックサム](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0)
+**[2.1.1 インストールパッケージをダウンロード](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [リリースノートとチェックサム](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
 
 ## インストール
 
 1. ゲームを終了し、Steam の Mayday Airways → 管理 → ローカルファイルを閲覧を開きます。
 2. リリースの ZIP をそのフォルダーへ展開し、`version.dll` と `MaydayAirways.exe` を同じ階層に置きます。既存の `UserData/Loader.cfg` はバックアップし、設定を統合する場合は `mono_bleeding_edge_environment_patches = true` を維持します。
-3. Steam から起動し、メインメニューの **設定** の横にある **MOD 管理** を開きます。**MOD を追加** から製品版向けの `.maydaymod` または `.zip` を選びます。
+3. Steam から起動し、メインメニューの **設定** の下にある **MOD 管理** を開きます。**MOD を追加** から製品版向けの `.maydaymod` または `.zip` を選びます。
 4. 取り込んだパッケージは初期状態では無効です。有効にしてゲームを再起動します。無効化と削除も再起動後に反映されます。
 
 ## ゲーム言語と MOD 用 API

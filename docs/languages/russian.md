@@ -2,15 +2,15 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · **Русский** · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · [Deutsch](german.md) · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Установка и управление модами для полной Steam-версии Mayday Airways на Windows x64 (Unity Mono). Версия 2.1.0 проверена на игре 1.0, сборка Steam 27058145. В комплект входит MelonLoader 0.7.3 с включённым патчем среды Mono.
+Установка и управление модами для полной Steam-версии Mayday Airways на Windows x64 (Unity Mono). Версия 2.1.1 проверена на игре 1.0, сборка Steam 27058145. В комплект входит MelonLoader 0.7.3 с включённым патчем среды Mono.
 
-**[Скачать установочный архив 2.1.0](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [Описание релиза и контрольная сумма](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0)
+**[Скачать установочный архив 2.1.1](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Описание релиза и контрольная сумма](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
 
 ## Установка
 
 1. Закройте игру. В Steam откройте Mayday Airways → Управление → Просмотреть локальные файлы.
 2. Распакуйте ZIP из релиза так, чтобы `version.dll` находился рядом с `MaydayAirways.exe`. Сохраните копию своего `UserData/Loader.cfg` и оставьте `mono_bleeding_edge_environment_patches = true` при объединении настроек.
-3. Запустите игру через Steam и откройте **Менеджер модов** рядом с **Настройками**. Нажмите **Добавить мод** и выберите `.maydaymod` или `.zip` для полной версии.
+3. Запустите игру через Steam и откройте **Менеджер модов** под пунктом **Настройки**. Нажмите **Добавить мод** и выберите `.maydaymod` или `.zip` для полной версии.
 4. Импортированные пакеты изначально выключены. Включите пакет и перезапустите игру. Отключение и удаление также применяются после перезапуска.
 
 ## Язык игры и API модов

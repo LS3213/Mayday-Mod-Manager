@@ -2,15 +2,15 @@
 
 [English](en.md) · [Türkçe](tr.md) · [简体中文](../../README.md) · [Русский](russian.md) · [Español](spanish.md) · [Português (Brasil)](brazilian.md) · **Deutsch** · [Français](french.md) · [日本語](japanese.md) · [한국어](koreana.md) · [Polski](polish.md)
 
-Installiere und verwalte Mods für die Steam-Vollversion von Mayday Airways unter Windows x64 (Unity Mono). Version 2.1.0 wurde mit Spielversion 1.0 und Steam-Build 27058145 getestet. MelonLoader 0.7.3 ist enthalten, der Mono-Umgebungspatch ist aktiviert.
+Installiere und verwalte Mods für die Steam-Vollversion von Mayday Airways unter Windows x64 (Unity Mono). Version 2.1.1 wurde mit Spielversion 1.0 und Steam-Build 27058145 getestet. MelonLoader 0.7.3 ist enthalten, der Mono-Umgebungspatch ist aktiviert.
 
-**[Installationspaket 2.1.0 herunterladen](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.0/Mayday-MOD-Manager-Full-2.1.0.zip)** · [Versionshinweise und Prüfsumme](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.0)
+**[Installationspaket 2.1.1 herunterladen](https://github.com/LS3213/Mayday-Mod-Manager/releases/download/manager-v2.1.1/Mayday-MOD-Manager-Full-2.1.1.zip)** · [Versionshinweise und Prüfsumme](https://github.com/LS3213/Mayday-Mod-Manager/releases/tag/manager-v2.1.1)
 
 ## Installation
 
 1. Beende das Spiel. Öffne in Steam Mayday Airways → Verwalten → Lokale Dateien durchsuchen.
 2. Entpacke das Release-ZIP in diesen Ordner. `version.dll` muss neben `MaydayAirways.exe` liegen. Sichere eine vorhandene `UserData/Loader.cfg` und behalte beim Zusammenführen `mono_bleeding_edge_environment_patches = true` bei.
-3. Starte das Spiel über Steam. Öffne den **Mod-Manager** neben **Einstellungen** und wähle über **Mod hinzufügen** ein `.maydaymod`- oder `.zip`-Paket für die Vollversion aus.
+3. Starte das Spiel über Steam. Öffne den **Mod-Manager** unter **Einstellungen** und wähle über **Mod hinzufügen** ein `.maydaymod`- oder `.zip`-Paket für die Vollversion aus.
 4. Importierte Pakete sind zunächst deaktiviert. Aktiviere ein Paket und starte das Spiel neu. Deaktivieren und Löschen werden ebenfalls nach einem Neustart wirksam.
 
 ## Spielsprache und Mod-API
